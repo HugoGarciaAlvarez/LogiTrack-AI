@@ -1,0 +1,19 @@
+# Entorno virtual local
+.venv/
+venv/
+env/
+
+# Variables de entorno locales (¡SECRETO!)
+.env
+
+# Caché de Python
+**/__pycache__/
+*.pyc
+
+# Archivos de datos generados en las pruebas
+*.json
+*.png
+*.jpg
+
+# Configuración de editores (VS Code)
+.vscode/
